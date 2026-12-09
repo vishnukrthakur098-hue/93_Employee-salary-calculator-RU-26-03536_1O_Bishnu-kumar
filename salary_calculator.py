@@ -1,12 +1,6 @@
 """
 Employee Salary Calculator
 PS No.: 93
-Language: Python 3
-
-Tax rule from the assignment:
-- Gross salary up to Rs. 25,000: 0% tax
-- Gross salary from Rs. 25,001 to Rs. 50,000: 5% tax
-- Gross salary above Rs. 50,000: 10% tax
 
 """
 
